@@ -1,0 +1,10 @@
+{
+  "choose_challan": "Choose the type of challan",
+  "deposit": "Deposit",
+  "withdrawal": "Withdrawal",
+  "fee_payment": "Fee Payment",
+  "upload_extract": "Upload & Extract",
+  "reset": "Reset",
+  "preview": "Preview",
+  "form_title": "{{type}} Form"
+}
